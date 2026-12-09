@@ -48,7 +48,7 @@ var WEB3FORMS_KEY = 'ce20b875-e19d-4248-94bd-5bbaf136de31';
 (function(){
   var data = window.DOMS || [], box = document.getElementById('dlist'), q = document.getElementById('dq'), c = document.getElementById('dcount');
   if (!box) return;
-  var tag = {'In use':['u','In use'],'Redirects':['r','Redirects'],'Available':['a','Available']};
+  var tag = {'In use':['u','In use'],'Redirects':['r','Redirects'],'Available':['a','To lease']};
   function esc(s){return s.replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
   function draw(){
     var t = (q.value||'').toLowerCase().trim(), groups = {}, n = 0;
